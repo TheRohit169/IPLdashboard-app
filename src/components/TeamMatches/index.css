@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.team-matches-container {
+  min-height: 100vh;
+  background-color: #0f172a;
+  padding: 20px;
+}
+
+.team-banner {
+  width: 100%;
+}
+
+.matches-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+}
